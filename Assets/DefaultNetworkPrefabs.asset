@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e651dbb3fbac04af2b8f5abf007ddc23, type: 3}
+  m_Name: DefaultNetworkPrefabs
+  m_EditorClassIdentifier: 
+  IsDefault: 1
+  List:
+  - Override: 0
+    Prefab: {fileID: 7765693027594014306, guid: ea02f074793930d4baaee7a86977e844, type: 3}
+    SourcePrefabToOverride: {fileID: 0}
+    SourceHashToOverride: 0
+    OverridingTargetPrefab: {fileID: 0}
+  - Override: 0
+    Prefab: {fileID: 7441030190917372538, guid: 7da513fb3f954f64291bcfab279c7e67, type: 3}
+    SourcePrefabToOverride: {fileID: 0}
+    SourceHashToOverride: 0
+    OverridingTargetPrefab: {fileID: 0}
+  - Override: 0
+    Prefab: {fileID: 7404149694918168471, guid: 5b6ae28ca9afa614c9daaec92124e395, type: 3}
+    SourcePrefabToOverride: {fileID: 0}
+    SourceHashToOverride: 0
+    OverridingTargetPrefab: {fileID: 0}
+  - Override: 0
+    Prefab: {fileID: 8910836185149102048, guid: 353da482129d2a6469f097fd800d0b47, type: 3}
+    SourcePrefabToOverride: {fileID: 0}
+    SourceHashToOverride: 0
+    OverridingTargetPrefab: {fileID: 0}
+  - Override: 0
+    Prefab: {fileID: 8590759145741377933, guid: ce770e426f628234080dbd9c391aca92, type: 3}
+    SourcePrefabToOverride: {fileID: 0}
+    SourceHashToOverride: 0
+    OverridingTargetPrefab: {fileID: 0}
+  - Override: 2
+    Prefab: {fileID: 8704675236445885723, guid: b0906e7236e27b6448eb513ea704d827, type: 3}
+    SourcePrefabToOverride: {fileID: 0}
+    SourceHashToOverride: 4077468358
+    OverridingTargetPrefab: {fileID: 8704675236445885723, guid: b0906e7236e27b6448eb513ea704d827, type: 3}
+  - Override: 0
+    Prefab: {fileID: 8704675236445885723, guid: b0906e7236e27b6448eb513ea704d827, type: 3}
+    SourcePrefabToOverride: {fileID: 0}
+    SourceHashToOverride: 4077468358
+    OverridingTargetPrefab: {fileID: 8704675236445885723, guid: b0906e7236e27b6448eb513ea704d827, type: 3}
+  - Override: 0
+    Prefab: {fileID: 4088486245366172434, guid: 6d4a10338ce49c94a8bdf52711db29bd, type: 3}
+    SourcePrefabToOverride: {fileID: 0}
+    SourceHashToOverride: 4077468358
+    OverridingTargetPrefab: {fileID: 8704675236445885723, guid: b0906e7236e27b6448eb513ea704d827, type: 3}
+  - Override: 0
+    Prefab: {fileID: 6567350461221896220, guid: 7c33fba71b754a5419ad74dc22676925, type: 3}
+    SourcePrefabToOverride: {fileID: 0}
+    SourceHashToOverride: 0
+    OverridingTargetPrefab: {fileID: 0}
